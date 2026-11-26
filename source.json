@@ -4,8 +4,13 @@
   "version": "v6.2.0",
   "commit_sha": "a309ff8b426b58ec0e2a45f0f869d46889d02405",
   "url": "https://github.com/actions/setup-python",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/actions/setup-python/v6.2.0/sha256-8f3e1b1a896bd73b1cac0b6c0ad7efd2880b3c0c98dc3ab16a0ecebc60b0771d.tar.gz",
+    "sha256": "8f3e1b1a896bd73b1cac0b6c0ad7efd2880b3c0c98dc3ab16a0ecebc60b0771d",
+    "size_bytes": 1363860
+  }
 }
